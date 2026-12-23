@@ -1,5 +1,7 @@
 # Herdr SDLC
 
+[![CI](https://github.com/fyndx/herdr-sdlc/actions/workflows/ci.yml/badge.svg)](https://github.com/fyndx/herdr-sdlc/actions/workflows/ci.yml)
+
 A Herdr layout and mod that organises agent sessions by **task** instead of by terminal. A task goes through phases (plan, code, review…). Each phase remembers which agent worked on it, what it was told, what it produced and what changed in the code, and a canvas shows all of it.
 
 It works with any agent Herdr can launch.
@@ -85,7 +87,14 @@ A persona is who does a phase: instructions, plus an optional agent, model and a
 
 ```sh
 bun test            # the logic in mods/sdlc/lib
-scripts/check.sh    # loads every part in Herdr's checker
+scripts/syntax.sh   # every file parses
+scripts/check.sh    # loads every part in Herdr's checker; needs the app
 ```
 
 `lib/` has no Herdr imports. `store.js` reads and writes tasks, `launch.js` starts agents, the other files are UI. See [RECIPE.md](RECIPE.md) to extend it.
+
+CI runs the first two on Linux and macOS.
+
+## License
+
+[MIT](LICENSE), except `layouts/sdlc.json`, which is adapted from Herdr under the [Apache License 2.0](layouts/NOTICE.md).
