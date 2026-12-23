@@ -1,0 +1,6 @@
+.remember/
+node_modules/
+.DS_Store
+*.error
+jsconfig.json
+*.d.ts

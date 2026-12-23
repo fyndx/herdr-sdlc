@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "palette": [
+    { "title": "New SDLC task", "command": "sdlc.new-task", "group": "SDLC", "words": "task plan code review" },
+    { "title": "New SDLC project", "command": "sdlc.new-project", "group": "SDLC", "words": "project repo folder" },
+    { "title": "SDLC settings", "command": "sdlc.settings", "group": "SDLC", "words": "storage obsidian vault" },
+    { "title": "SDLC personas", "command": "sdlc.personas", "group": "SDLC", "words": "agent role reviewer planner" },
+    { "title": "Switch to the SDLC layout", "command": "layout.switch", "args": { "name": "sdlc" }, "group": "SDLC", "words": "canvas tasks" }
+  ]
+}
